@@ -13,6 +13,8 @@ export type ChatOptions = {
   maxTokens?: number;
   temperature?: number;
   timeoutMs?: number;
+  /** Omitted from the request when neither this nor SUBQ_REASONING_EFFORT is set. */
+  reasoningEffort?: string;
 };
 
 import type { ChatUsage } from './report-types.ts';
@@ -52,7 +54,8 @@ export async function chat(
   const { baseUrl, model } = subqConfig();
   const maxTokens =
     options.maxTokens ?? (Number(process.env.SUBQ_MAX_TOKENS) || 32_000);
-  const reasoningEffort = process.env.SUBQ_REASONING_EFFORT;
+  const reasoningEffort =
+    options.reasoningEffort ?? process.env.SUBQ_REASONING_EFFORT;
   const controller = new AbortController();
   const timer = setTimeout(
     () => controller.abort(),
