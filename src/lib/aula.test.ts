@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import { docFromText } from './corpus.ts';
-import { normalizeNotas, parseCorreccion, verifyCitations } from './aula.ts';
+import { normalizeNotas, parseCorreccion, parseTriage, verifyCitations } from './aula.ts';
 
 const VALID = JSON.stringify({
   resumen: 'Tres entregas, nivel desparejo.',
@@ -92,5 +92,31 @@ describe('verifyCitations', () => {
     const checked = verifyCitations(correccion, docs);
     assert.equal(checked.stats.total, 1);
     assert.equal(checked.stats.verified, 1);
+  });
+});
+
+describe('parseTriage', () => {
+  it('parsea candidatos y descarta los vacíos', () => {
+    const raw = JSON.stringify({
+      candidatos: [
+        { id: 1, tipo: 'incompleta', resumen: 'falta cierre', docs: ['e.md'], lineas: [3] },
+        { id: 2, resumen: '' },
+      ],
+    });
+    const { candidates, error } = parseTriage(raw);
+    assert.equal(error, undefined);
+    assert.equal(candidates?.length, 1);
+  });
+
+  it('recupera una lista truncada', () => {
+    const raw = '{"candidatos":[{"id":1,"resumen":"a"},{"id":2,"resumen":"b';
+    const { candidates } = parseTriage(raw);
+    assert.equal(candidates?.length, 1);
+  });
+
+  it('rechaza prosa', () => {
+    const { candidates, error } = parseTriage('sin candidatos');
+    assert.equal(candidates, null);
+    assert.ok(error);
   });
 });

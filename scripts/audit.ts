@@ -12,17 +12,20 @@ import { runAula } from '../src/lib/audit.ts';
 import { assembleCorpus, docFromText, isSupportedText } from '../src/lib/corpus.ts';
 import { subqConfig } from '../src/lib/subq.ts';
 
-type Options = { paths: string[]; focus: string; out: string };
+type Options = { paths: string[]; focus: string; out: string; twoPhase: boolean };
 
 function parseArgs(argv: string[]): Options {
   const paths: string[] = [];
   let focus = '';
   let out = 'out';
+  let twoPhase = false;
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i] ?? '';
     if (arg === '--focus') {
       focus = argv[i + 1] ?? '';
       i += 1;
+    } else if (arg === '--two-phase') {
+      twoPhase = true;
     } else if (arg === '--out') {
       out = argv[i + 1] ?? 'out';
       i += 1;
@@ -37,7 +40,7 @@ function parseArgs(argv: string[]): Options {
     console.error('Uso: node scripts/audit.ts <carpeta-o-archivos...> [--focus "..."] [--out dir]');
     process.exit(1);
   }
-  return { paths, focus, out };
+  return { paths, focus, out, twoPhase };
 }
 
 async function collectFiles(target: string): Promise<string[]> {
@@ -86,6 +89,7 @@ async function main() {
 
   const outcome = await runAula(corpus, docs, {
     ...(options.focus ? { instruction: options.focus } : {}),
+    ...(options.twoPhase ? { mode: 'two-phase' as const } : {}),
   });
 
   if (!outcome.ok) {

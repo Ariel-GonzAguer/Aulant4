@@ -57,6 +57,12 @@ npm run audit -- samples/clase   # o por consola
 - `npm test` corre los tests del núcleo: recálculo determinístico de notas, parseo, recorte de JSON y verificación de citas.
 - El botón **Ver ejemplo** (o `/?example=1`) muestra la corrección real guardada en `docs/example-correccion.json` sin gastar una llamada.
 
+## Cuando el modelo no devuelve nada
+
+Savant razona internamente antes de responder y ese razonamiento se cobra contra el presupuesto de salida (tope real: 32k tokens). En corpus largos puede agotarlo y devolver una respuesta vacía. No es un problema de longitud de contexto: importa la dificultad de la tarea, no cuántos tokens entran.
+
+Aula lo maneja en capas: salida acotada, reintento que baja el esfuerzo de razonamiento, y en el modo `auto` (default) una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que corrige todas las entregas verificando esos candidatos. Cada fase manda el paquete completo. Se fuerza con `--two-phase` en el CLI.
+
 ## Estructura
 
 ```
