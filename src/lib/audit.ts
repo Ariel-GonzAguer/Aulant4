@@ -52,9 +52,9 @@ export function planRetry(input: {
 }): RetryPlan {
   const burnedOnReasoning =
     input.finishReason === 'length' && input.contentLength === 0;
-  if (burnedOnReasoning && input.currentEffort !== 'low') {
+  if (burnedOnReasoning && input.currentEffort !== 'minimal') {
     return {
-      reasoningEffort: 'low',
+      reasoningEffort: 'minimal',
       extraInstruction:
         'El intento anterior agotó todo el presupuesto de salida en razonamiento interno. ' +
         'Esta vez sé breve: máximo 10 ítems por lista, textos cortos, y respondé solo con el objeto JSON.',
@@ -73,7 +73,7 @@ export function explainFailure(error: string): string {
   return (
     `${error}\n` +
     'El modelo gastó todo el presupuesto de salida antes de escribir la corrección. Qué ayuda: ' +
-    'correr con SUBQ_REASONING_EFFORT=low, o procesar un subconjunto más chico. Qué no ayuda: ' +
+    'correr con SUBQ_REASONING_EFFORT=minimal, o procesar un subconjunto más chico. Qué no ayuda: ' +
     'subir SUBQ_MAX_TOKENS por encima de 32k, porque el modelo se detiene igual a los 32k tokens de salida.'
   );
 }
@@ -230,7 +230,7 @@ async function runTwoPhase(
   docs: CorpusDoc[],
   deps: Deps,
 ): Promise<CorreccionOutcome> {
-  const effort = deps.reasoningEffort ?? 'low';
+  const effort = deps.reasoningEffort ?? 'minimal';
 
   const triage = await chat(
     [

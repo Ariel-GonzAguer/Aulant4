@@ -61,7 +61,7 @@ npm run audit -- samples/clase   # o por consola
 
 Savant razona internamente antes de responder y ese razonamiento se cobra contra el presupuesto de salida (tope real: 32k tokens). En corpus largos puede agotarlo y devolver una respuesta vacía. No es un problema de longitud de contexto: importa la dificultad de la tarea, no cuántos tokens entran.
 
-Aula lo maneja en capas: salida acotada, reintento que baja el esfuerzo de razonamiento, y en el modo `auto` (default) una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que corrige todas las entregas verificando esos candidatos. Cada fase manda el paquete completo. Se fuerza con `--two-phase` en el CLI.
+Aula lo maneja en capas: salida acotada, reintento que baja el esfuerzo de razonamiento, y en el modo `auto` (default) una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que corrige todas las entregas verificando esos candidatos. Cada fase manda el paquete completo. Se fuerza con `--two-phase` en el CLI. El triaje y los reintentos usan `reasoning_effort: minimal` (el valor más bajo aceptado) porque es lo que efectivamente deja lugar para la respuesta.
 
 ## Estructura
 
