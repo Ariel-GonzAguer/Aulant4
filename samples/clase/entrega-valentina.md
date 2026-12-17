@@ -1,0 +1,3 @@
+Nombre: Valentina Cruz
+
+En mi opinión el celular debería permitirse en clase porque ayuda a aprender si se usa bien. Muchos docentes lo usan para buscar información en el momento: en una clase de historia podemos verificar una fecha o un mapa sin esperar al libro de texto. Además permite hacer actividades colaborativas rápidas. También hay riesgos: los chicos se distraen con las redes y juegos, y eso afecta la atención. Algunos estudios dicen que las pantallas en exceso son malas para la concentración en la escuela. Por eso pienso que la solución no es prohibir para siempre sino poner reglas claras y usarlo en momentos puntuales. En conclusión, permitir el celular con reglas es mejor que prohibirlo, porque prohibir no enseña nada.
