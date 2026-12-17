@@ -87,3 +87,11 @@ Hecho con [Waku](https://waku.gg), React 19 y Tailwind CSS.
 - Propone una nota; la decisión final es de la docente.
 - Puede equivocarse al interpretar; las citas se verifican, las conclusiones no.
 - No detecta plagio contra internet: solo parecidos dentro del paquete entregado.
+
+## Licencia
+
+GNU Affero General Public License v3.0 o posterior (ver [LICENSE](LICENSE)).
+Copyright 2026 Ariel-GonzAguer.
+Cualquiera puede usar y modificar Aula, pero si la despliega como servicio, las
+mejoras vuelven a la comunidad: es la licencia que mejor protege un producto
+que maneja datos de menores.
