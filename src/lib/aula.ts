@@ -59,8 +59,8 @@ Reglas:
 4. El feedback va dirigido al alumno, en segunda persona, concreto y amable; citá su texto con documento y línea cuando observes algo puntual.
 5. Solo citás líneas que existen, con el nombre exacto del documento y la cita literal.
 6. Si una entrega está incompleta o no se puede leer, decilo y no inventes.
-7. Sé breve: máximo 6 criterios por alumno, 4 fortalezas, 4 puntos a mejorar, 5 errores comunes.
-8. Respondé SOLO con JSON válido, sin markdown:
+7. Sé breve: máximo 6 criterios por alumno, 2 fortalezas, 2 puntos a mejorar, 5 errores comunes. El JSON completo de TODA la clase sale en UNA sola respuesta con presupuesto de salida acotado: comentario de cada criterio en una frase corta (máximo ~15 palabras), cita textual de hasta 12 palabras, feedback de 1-2 frases, fortalezas y a_mejorar con un ítem corto cada una. Sin repetir ni parafrasear el texto del alumno.
+8. Respondé SOLO con JSON válido, sin markdown, compacto (sin indentar):
 {
   "resumen": "2-4 frases: cuántas entregas, cómo se ve la clase en general",
   "alumnos": [
@@ -68,9 +68,9 @@ Reglas:
       "nombre": "nombre del alumno (del archivo o del texto)",
       "nota": 7.5,
       "criterios": [
-        { "criterio": "nombre del criterio de la rúbrica", "nivel": "logrado|en proceso|no logrado", "puntos": 2.5, "maximo": 3, "comentario": "por qué", "cita": { "doc": "entrega-x.md", "line": 12, "quote": "texto literal" } }
+        { "criterio": "nombre del criterio de la rúbrica", "nivel": "logrado|en proceso|no logrado", "puntos": 2.5, "maximo": 3, "comentario": "por qué, en una frase corta", "cita": { "doc": "entrega-x.md", "line": 12, "quote": "hasta 12 palabras, literal" } }
       ],
-      "feedback": "3-5 frases para el alumno",
+      "feedback": "1-2 frases para el alumno",
       "fortalezas": ["..."],
       "a_mejorar": ["..."]
     }
@@ -90,7 +90,7 @@ export function buildUserPrompt(corpusText: string, instruction?: string): strin
 
 ===== FIN DEL PAQUETE =====
 
-${focus ? `La docente aclara: ${focus}\n\n` : ''}Corregí todas las entregas y devolvé el JSON.`;
+${focus ? `La docente aclara: ${focus}\n\n` : ''}Corregí todas las entregas y devolvé el JSON completo y compacto (sin indentar).`;
 }
 
 function extractJson(raw: string): string | null {
@@ -351,7 +351,7 @@ export function buildDetailUserPrompt(
 ${focus ? `La docente aclara: ${focus}\n\n` : ''}Un triaje sobre esta misma clase propuso estos candidatos:
 ${JSON.stringify(candidates)}
 
-Verificá cada candidato contra el paquete y devolvé el JSON final de la corrección. Corregí TODAS las entregas (aunque un candidato hable de una sola), descartá los falsos positivos y mantené el mismo criterio entre alumnos. Citá documento y línea exactos, con cita literal. Textos breves.`;
+Verificá cada candidato contra el paquete y devolvé el JSON final de la corrección. Corregí TODAS las entregas (aunque un candidato hable de una sola), descartá los falsos positivos y mantené el mismo criterio entre alumnos. Citá documento y línea exactos, con cita literal. JSON compacto (sin indentar): comentario por criterio en una frase corta, citas de hasta 12 palabras, feedback de 1-2 frases.`;
 }
 
 export function parseTriage(raw: string): {
