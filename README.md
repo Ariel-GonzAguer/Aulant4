@@ -39,6 +39,10 @@ npm install
 export SUBQ_API_KEY=sk-...   # de https://console.subq.ai
 npm run dev                 # http://localhost:3000
 npm run audit -- samples/clase   # o por consola
+
+# clase grande sintética (30 entregas): generarla y corregirla
+npm run generar                    # escribe samples/clase-grande/
+npm run audit -- samples/clase-grande --out out/clase-grande
 ```
 
 ## Clase de ejemplo
@@ -50,6 +54,8 @@ npm run audit -- samples/clase   # o por consola
 ## Un ejemplo real
 
 [`docs/example-correccion.md`](docs/example-correccion.md) es la corrección real de la clase de ejemplo: notas 10 / 4 / 8, promedio 7.3, 9/9 citas verificadas y la copia parcial entre dos entregas detectada al leerlas juntas.
+
+Sobre una clase más grande —[`samples/clase-grande/`](samples/clase-grande), consigna + rúbrica + 30 entregas generadas con patrones sembrados— la corrección de referencia real ([`docs/ejemplo-clase-grande.md`](docs/ejemplo-clase-grande.md)) devolvió las **30 notas con 24/24 citas verificadas**, promedio 6.6, los criterios más flojos, qué reenseñar y **5 pares de entregas sospechosamente parecidas** (uno sembrado a propósito: "párrafos casi idénticos de la línea 5 a la 21"), en un solo pedido de ~13k tokens de entrada: 1 intento, 147 segundos, 15.310 tokens de salida y 15.550 caracteres de razonamiento interno (`reasoning_effort: minimal`).
 
 - Variables opcionales para corridas grandes: `SUBQ_MAX_TOKENS` (presupuesto de salida, por defecto 32k) y `SUBQ_REASONING_EFFORT` (por defecto `minimal`, el valor más bajo aceptado y el único que deja lugar seguro para la respuesta; `none` está rechazado por la API).
 
@@ -83,8 +89,10 @@ src/
       sample.ts    GET /sample
 scripts/
   audit.ts         CLI sobre una carpeta o archivos
+  generar-clase.ts genera la clase grande sintética (npm run generar)
 samples/
   clase/           consigna, rúbrica y entregas de ejemplo
+  clase-grande/    consigna + rúbrica + 30 entregas (npm run generar)
 ```
 
 Hecho con [Waku](https://waku.gg), React 19 y Tailwind CSS.

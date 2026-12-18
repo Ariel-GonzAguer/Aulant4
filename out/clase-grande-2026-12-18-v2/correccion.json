@@ -1,0 +1,1997 @@
+{
+  "correccion": {
+    "resumen": "30 entregas de 4° año sobre el ciclo urbano del agua. La clase se parte en dos: un grupo que desarrolla el ciclo, cita la carpeta y propone medidas, y otro que junta frases sueltas con cierres genéricos. Hay muchas oraciones idénticas entre compañeros y casi todos los textos quedan cortos frente a las 500-800 palabras pedidas.",
+    "alumnos": [
+      {
+        "nombre": "Valentina Ruiz",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Recorre el circuito completo y conecta el final con el principio.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales entre comillas, bien integradas.",
+            "cita": {
+              "doc": "02-entrega-ruiz.md",
+              "line": 9,
+              "quote": "sin tratamiento, el río devuelve lo que le tiramos",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas claras con justificación de costo.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Prosa ordenada y correcta.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Texto por debajo de las 500 palabras.",
+            "cita": null
+          }
+        ],
+        "feedback": "Muy buen desarrollo del ciclo y de las medidas. Para subir, ampliá hasta las 500-800 palabras y sumá más evidencia de la salida al tanque.",
+        "fortalezas": [
+          "Citas textuales bien integradas",
+          "Medidas justificadas por costo"
+        ],
+        "a_mejorar": [
+          "Extensión pedida",
+          "Más datos de la salida"
+        ]
+      },
+      {
+        "nombre": "Mateo Sosa",
+        "nota": 3.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 3,
+            "comentario": "Menciona planta y evaporación, pero no arma el circuito completo.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "No cita ningún pasaje entre comillas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Solo ideas vagas sin justificación.",
+            "cita": {
+              "doc": "03-entrega-sosa.md",
+              "line": 11,
+              "quote": "no desperdiciar, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Frases sueltas y cierre genérico.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Muy corto y sin fuentes.",
+            "cita": null
+          }
+        ],
+        "feedback": "Tenés algunas piezas del ciclo, pero falta unirlas en un recorrido río-planta-red-río. Sumá dos citas de la carpeta y dos medidas que puedas explicar.",
+        "fortalezas": [
+          "Menciona la planta potabilizadora"
+        ],
+        "a_mejorar": [
+          "Citar la carpeta",
+          "Desarrollar medidas concretas"
+        ]
+      },
+      {
+        "nombre": "Camila Ferreyra",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido urbano, aunque el ciclo natural ocupa más espacio.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una sola cita textual.",
+            "cita": {
+              "doc": "04-entrega-ferreyra.md",
+              "line": 9,
+              "quote": "el 68% del agua potable de la región sale del río",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida, sin justificación de cada una.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Clara, con un cierre algo débil.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Por debajo de la extensión pedida.",
+            "cita": null
+          }
+        ],
+        "feedback": "El texto sobre la red y el tratamiento está bien logrado. Sumá una segunda medida justificada y otra cita para cumplir la consigna.",
+        "fortalezas": [
+          "Explica el circuito urbano",
+          "Coherencia general"
+        ],
+        "a_mejorar": [
+          "Segunda medida justificada",
+          "Más citas textuales"
+        ]
+      },
+      {
+        "nombre": "Thiago Duarte",
+        "nota": 5.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Describe bien el ciclo y el tratamiento cloacal.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "No cita pasajes entre comillas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida con justificación breve.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Ordenado, aunque sin cierre propio.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto y sin evidencia textual.",
+            "cita": null
+          }
+        ],
+        "feedback": "Mostrás buen manejo del circuito y de la planta cloacal. Falta lo central: citar dos pasajes de la carpeta y proponer dos medidas justificadas.",
+        "fortalezas": [
+          "Circuito claro",
+          "Menciona estándares del efluente"
+        ],
+        "a_mejorar": [
+          "Citar la carpeta entre comillas",
+          "Completar el cierre"
+        ]
+      },
+      {
+        "nombre": "Julieta Acuña",
+        "nota": 3.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 3,
+            "comentario": "Lista varias etapas pero no las conecta en un circuito.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas textuales.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Ideas vagas, sin implementación.",
+            "cita": {
+              "doc": "06-entrega-acuña.md",
+              "line": 11,
+              "quote": "cuidar el agua, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Enumeración de frases y cierre tautológico.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Texto muy corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "Tenés varias piezas del sistema, pero aparecen como lista. Elegí un recorrido y contalo en orden, con una cita y una medida concreta.",
+        "fortalezas": [
+          "Nombra varias etapas del sistema"
+        ],
+        "a_mejorar": [
+          "Organizar el recorrido",
+          "Medidas concretas"
+        ]
+      },
+      {
+        "nombre": "Franco Molina",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido, aunque le falta el retorno cloacal.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "07-entrega-molina.md",
+              "line": 9,
+              "quote": "el 68% del agua potable de la región sale del río",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una sola medida.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcto y legible.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto para lo pedido.",
+            "cita": null
+          }
+        ],
+        "feedback": "El texto fluye y la cita está bien usada. Agregá el tramo cloacal y una segunda medida justificada.",
+        "fortalezas": [
+          "Prosa clara",
+          "Cita pertinente"
+        ],
+        "a_mejorar": [
+          "Tramo cloacal",
+          "Segunda medida"
+        ]
+      },
+      {
+        "nombre": "Sofía Bravo",
+        "nota": 5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2,
+            "maximo": 3,
+            "comentario": "Mezcla ciclo natural y urbano sin orden.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "No cita pasajes.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida, sin justificar.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Ortografía correcta, repite una frase.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto y con repeticiones.",
+            "cita": null
+          }
+        ],
+        "feedback": "Hay ideas valiosas sobre medidores y tratamiento. Ordená el recorrido y apoyate en citas de la carpeta en vez de repetir frases.",
+        "fortalezas": [
+          "Aporta ideas propias",
+          "Ortografía cuidada"
+        ],
+        "a_mejorar": [
+          "Evitar repeticiones",
+          "Citar la carpeta"
+        ]
+      },
+      {
+        "nombre": "Lautaro Ibáñez",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Circuito completo con causas y consecuencias.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales bien elegidas.",
+            "cita": {
+              "doc": "09-entrega-ibáñez.md",
+              "line": 9,
+              "quote": "las pérdidas de red pueden superar el 30% del volumen producido",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas concretas y justificadas.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Texto bien organizado y correcto.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Aún por debajo de las 500 palabras.",
+            "cita": null
+          }
+        ],
+        "feedback": "Trabajo muy completo: ciclo, citas y medidas bien articulados. Solo te falta ajustar la extensión mínima.",
+        "fortalezas": [
+          "Dos citas textuales",
+          "Medidas justificadas"
+        ],
+        "a_mejorar": [
+          "Extensión",
+          "Evitar repetir la misma frase"
+        ]
+      },
+      {
+        "nombre": "Martina Quiroga",
+        "nota": 9,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Desarrollo completo del circuito.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales bien usadas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas claras y justificadas.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Prosa ordenada y correcta.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 1,
+            "comentario": "Texto casi idéntico al de otro compañero.",
+            "cita": null
+          }
+        ],
+        "feedback": "El escrito está muy bien armado, pero coincide casi palabra por palabra con otra entrega. La consigna pide texto propio: reescribilo con tus palabras.",
+        "fortalezas": [
+          "Citas y medidas completas"
+        ],
+        "a_mejorar": [
+          "Producción propia",
+          "Extensión"
+        ]
+      },
+      {
+        "nombre": "Benjamín Peralta",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Recorre el circuito con precisión.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales correctas.",
+            "cita": {
+              "doc": "11-entrega-peralta.md",
+              "line": 9,
+              "quote": "cada persona de la ciudad usa cerca de 180 litros por día",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas concretas con justificación.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Bien organizado y correcto.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto para la consigna.",
+            "cita": null
+          }
+        ],
+        "feedback": "Muy buen texto, con citas y medidas sólidas. Repetís una frase del tanque; ajustá la extensión y la variedad.",
+        "fortalezas": [
+          "Dos citas",
+          "Medidas justificadas"
+        ],
+        "a_mejorar": [
+          "Repetición de frases",
+          "Extensión"
+        ]
+      },
+      {
+        "nombre": "Delfina Ríos",
+        "nota": 7.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen circuito, falta profundizar el tramo cloacal.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "12-entrega-ríos.md",
+              "line": 9,
+              "quote": "cada persona de la ciudad usa cerca de 180 litros por día",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una sola medida.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Prosa clara y bien organizada.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Por debajo de la extensión.",
+            "cita": null
+          }
+        ],
+        "feedback": "Se lee muy bien y la cita está bien elegida. Sumá una segunda medida justificada y otra cita para completar.",
+        "fortalezas": [
+          "Claridad",
+          "Cita pertinente"
+        ],
+        "a_mejorar": [
+          "Segunda medida",
+          "Más evidencia"
+        ]
+      },
+      {
+        "nombre": "Santino Vega",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Circuito completo y bien explicado.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales correctas.",
+            "cita": {
+              "doc": "13-entrega-vega.md",
+              "line": 9,
+              "quote": "las pérdidas de red pueden superar el 30% del volumen producido",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas con justificación.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Bien escrito y organizado.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto frente a lo pedido.",
+            "cita": null
+          }
+        ],
+        "feedback": "Muy buen trabajo: unís ciclo, citas y medidas. Cuidá la extensión y evitá repetir frases de otros compañeros.",
+        "fortalezas": [
+          "Dos citas",
+          "Medidas fundamentadas"
+        ],
+        "a_mejorar": [
+          "Extensión",
+          "Originalidad de algunas frases"
+        ]
+      },
+      {
+        "nombre": "Olivia Medina",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido, le falta más desarrollo.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "14-entrega-medina.md",
+              "line": 9,
+              "quote": "las pérdidas de red pueden superar el 30% del volumen producido",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida justificada.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcta, con cierre genérico.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "El planteo del pico de consumo es interesante y la cita está bien usada. Agregá una segunda medida y un cierre que retome el circuito.",
+        "fortalezas": [
+          "Aporta el pico de consumo",
+          "Cita correcta"
+        ],
+        "a_mejorar": [
+          "Cierre propio",
+          "Segunda medida"
+        ]
+      },
+      {
+        "nombre": "Emiliano Cabrera",
+        "nota": 4.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2,
+            "maximo": 3,
+            "comentario": "Describe el ciclo natural más que el urbano.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Ideas vagas.",
+            "cita": {
+              "doc": "15-entrega-cabrera.md",
+              "line": 11,
+              "quote": "no desperdiciar, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Ortografía correcta, cierre débil.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto y sin fuentes.",
+            "cita": null
+          }
+        ],
+        "feedback": "Empezás con una buena imagen de la canilla, pero luego queda el ciclo natural. Sumá el tramo urbano, una cita y una medida concreta.",
+        "fortalezas": [
+          "Apertura interesante",
+          "Ortografía"
+        ],
+        "a_mejorar": [
+          "Enfoque urbano",
+          "Medidas concretas"
+        ]
+      },
+      {
+        "nombre": "Renata Salgado",
+        "nota": 4,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2,
+            "maximo": 3,
+            "comentario": "Nombra etapas sin explicar el circuito.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Ideas vagas.",
+            "cita": {
+              "doc": "16-entrega-salgado.md",
+              "line": 11,
+              "quote": "no desperdiciar, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Enumeración y cierre tautológico.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Texto muy corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "Tenés varias etapas sueltas; falta conectarlas en un recorrido y explicarlas. Probá contar el viaje del agua en orden y proponer una medida concreta.",
+        "fortalezas": [
+          "Menciona varias etapas"
+        ],
+        "a_mejorar": [
+          "Conectar ideas",
+          "Medidas concretas"
+        ]
+      },
+      {
+        "nombre": "Tomás Ledesma",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido, falta el tramo cloacal.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "17-entrega-ledesma.md",
+              "line": 9,
+              "quote": "sin tratamiento, el río devuelve lo que le tiramos",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcto, cierre genérico.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "La cita está bien traída y el desarrollo del tratamiento es bueno. Agregá el retorno cloacal, una segunda medida y un cierre propio.",
+        "fortalezas": [
+          "Cita pertinente",
+          "Explica el tratamiento"
+        ],
+        "a_mejorar": [
+          "Cierre genérico",
+          "Segunda medida"
+        ]
+      },
+      {
+        "nombre": "Catalina Aguirre",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Circuito completo y bien explicado.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales correctas.",
+            "cita": {
+              "doc": "18-entrega-aguirre.md",
+              "line": 9,
+              "quote": "cada persona de la ciudad usa cerca de 180 litros por día",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas con justificación.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Muy bien organizado.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto frente a lo pedido.",
+            "cita": null
+          }
+        ],
+        "feedback": "Trabajo muy completo y bien escrito. Ajustá la extensión y revisá las frases que coinciden con otras entregas.",
+        "fortalezas": [
+          "Dos citas",
+          "Medidas justificadas"
+        ],
+        "a_mejorar": [
+          "Extensión",
+          "Frases compartidas con otros"
+        ]
+      },
+      {
+        "nombre": "Facundo Ojeda",
+        "nota": 5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2,
+            "maximo": 3,
+            "comentario": "Mezcla ciclo natural y urbano sin orden.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida mencionada.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcto, aunque desordenado.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "Tenés buenas piezas sobre pérdidas y clima. Ordenalas en un recorrido y sumá una cita y una segunda medida.",
+        "fortalezas": [
+          "Buenas ideas sobre pérdidas",
+          "Ortografía"
+        ],
+        "a_mejorar": [
+          "Orden del texto",
+          "Citar la carpeta"
+        ]
+      },
+      {
+        "nombre": "Luana Maldonado",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Circuito completo con buenos enlaces.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales correctas.",
+            "cita": {
+              "doc": "20-entrega-maldonado.md",
+              "line": 9,
+              "quote": "el 68% del agua potable de la región sale del río",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas claras y justificadas.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Muy bien escrito.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Por debajo de la extensión.",
+            "cita": null
+          }
+        ],
+        "feedback": "Excelente equilibrio entre ciclo, citas y medidas. Solo resta ampliar el texto hasta el mínimo pedido.",
+        "fortalezas": [
+          "Citas bien integradas",
+          "Medidas fundamentadas"
+        ],
+        "a_mejorar": [
+          "Extensión"
+        ]
+      },
+      {
+        "nombre": "Joaquín Etcheverry",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido, falta más desarrollo.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "21-entrega-etcheverry.md",
+              "line": 9,
+              "quote": "las pérdidas de red pueden superar el 30% del volumen producido",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida justificada.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcto, cierre genérico.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "El pico de consumo y la cita están bien elegidos. Agregá una segunda medida y un cierre que conecte con el circuito.",
+        "fortalezas": [
+          "Cita pertinente",
+          "Ejemplo concreto"
+        ],
+        "a_mejorar": [
+          "Segunda medida",
+          "Cierre propio"
+        ]
+      },
+      {
+        "nombre": "Mora Giménez",
+        "nota": 3.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 3,
+            "comentario": "Solo fragmentos del ciclo sin conexión.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Ideas vagas.",
+            "cita": {
+              "doc": "22-entrega-giménez.md",
+              "line": 11,
+              "quote": "cuidar el agua, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Frases sueltas y cierre vacío.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Muy corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "Aparecen etapas del sistema, pero sin un hilo que las una. Contá el recorrido en orden y proponé una medida que se pueda implementar.",
+        "fortalezas": [
+          "Nombra etapas del sistema"
+        ],
+        "a_mejorar": [
+          "Hilo del texto",
+          "Medidas concretas"
+        ]
+      },
+      {
+        "nombre": "Iván Barrios",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Circuito completo y bien explicado.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales correctas.",
+            "cita": {
+              "doc": "23-entrega-barrios.md",
+              "line": 9,
+              "quote": "sin tratamiento, el río devuelve lo que le tiramos",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas con justificación.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Bien escrito y organizado.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto para la consigna.",
+            "cita": null
+          }
+        ],
+        "feedback": "Muy buen desarrollo del circuito y de las medidas. Cuidá la extensión y revisá coincidencias con otras entregas.",
+        "fortalezas": [
+          "Dos citas",
+          "Medidas justificadas"
+        ],
+        "a_mejorar": [
+          "Extensión",
+          "Originalidad"
+        ]
+      },
+      {
+        "nombre": "Antonella Vera",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido, falta el tramo cloacal.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "24-entrega-vera.md",
+              "line": 9,
+              "quote": "el 68% del agua potable de la región sale del río",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una sola medida.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcta y legible.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corta.",
+            "cita": null
+          }
+        ],
+        "feedback": "El texto está claro y la cita bien usada. Sumá el retorno cloacal y una segunda medida justificada.",
+        "fortalezas": [
+          "Claridad",
+          "Cita pertinente"
+        ],
+        "a_mejorar": [
+          "Segunda medida",
+          "Tramo cloacal"
+        ]
+      },
+      {
+        "nombre": "Gael Romero",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen circuito, sin profundizar el tratamiento.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "25-entrega-romero.md",
+              "line": 9,
+              "quote": "el 68% del agua potable de la región sale del río",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida justificada.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcto, cierre débil.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "Buen uso de la cita y del mapa de la toma. Agregá una segunda medida y un cierre que retome el circuito.",
+        "fortalezas": [
+          "Cita pertinente",
+          "Menciona el mapa"
+        ],
+        "a_mejorar": [
+          "Segunda medida",
+          "Cierre"
+        ]
+      },
+      {
+        "nombre": "Paulina Navarro",
+        "nota": 5.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido urbano.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcta y ordenada.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto y sin fuentes.",
+            "cita": null
+          }
+        ],
+        "feedback": "El circuito está bien explicado y el pico de consumo es un buen aporte. Falta citar la carpeta y sumar una segunda medida.",
+        "fortalezas": [
+          "Circuito claro",
+          "Ejemplo del pico"
+        ],
+        "a_mejorar": [
+          "Citar la carpeta",
+          "Segunda medida"
+        ]
+      },
+      {
+        "nombre": "Dylan Correa",
+        "nota": 9.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "logrado",
+            "puntos": 3,
+            "maximo": 3,
+            "comentario": "Circuito completo y bien enlazado.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos citas literales correctas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Dos medidas con justificación.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "logrado",
+            "puntos": 2,
+            "maximo": 2,
+            "comentario": "Muy bien escrito.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto frente a lo pedido.",
+            "cita": null
+          }
+        ],
+        "feedback": "Trabajo completo y consistente. Ajustá la extensión y evitá repetir la frase del cuadro de consumos.",
+        "fortalezas": [
+          "Dos citas",
+          "Medidas claras"
+        ],
+        "a_mejorar": [
+          "Extensión",
+          "Repetición de frases"
+        ]
+      },
+      {
+        "nombre": "Bianca Escobar",
+        "nota": 3.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 3,
+            "comentario": "Fragmentos del ciclo sin conexión.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Ideas vagas.",
+            "cita": {
+              "doc": "28-entrega-escobar.md",
+              "line": 11,
+              "quote": "usar mejor el recurso, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Frases sueltas y cierre vacío.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Muy corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "El dato sobre la red cloacal es bueno, pero el resto queda en frases sueltas. Elegí un recorrido, citá la carpeta y proponé una medida concreta.",
+        "fortalezas": [
+          "Aporta un dato propio"
+        ],
+        "a_mejorar": [
+          "Conectar ideas",
+          "Citar la carpeta"
+        ]
+      },
+      {
+        "nombre": "Nicolás Paredes",
+        "nota": 7,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 2.5,
+            "maximo": 3,
+            "comentario": "Buen recorrido, falta el tramo cloacal.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Una cita textual.",
+            "cita": {
+              "doc": "29-entrega-paredes.md",
+              "line": 9,
+              "quote": "las pérdidas de red pueden superar el 30% del volumen producido",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Una medida.",
+            "cita": null
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 2,
+            "comentario": "Correcto y ordenado.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "La cita y el planteo sobre medidores están bien. Sumá el retorno cloacal y una segunda medida justificada.",
+        "fortalezas": [
+          "Cita pertinente",
+          "Buena prosa"
+        ],
+        "a_mejorar": [
+          "Tramo cloacal",
+          "Segunda medida"
+        ]
+      },
+      {
+        "nombre": "Alma Figueroa",
+        "nota": 3.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 3,
+            "comentario": "Fragmentos sin armar el circuito.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Ideas vagas.",
+            "cita": {
+              "doc": "30-entrega-figueroa.md",
+              "line": 11,
+              "quote": "cuidar el agua, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Frases sueltas y cierre vacío.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Muy corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "La imagen del cartel de la plaza es simpática, pero no alcanza para explicar el ciclo. Elegí un recorrido y sumá una cita y una medida concreta.",
+        "fortalezas": [
+          "Apertura con imagen concreta"
+        ],
+        "a_mejorar": [
+          "Desarrollo del ciclo",
+          "Medidas concretas"
+        ]
+      },
+      {
+        "nombre": "Bruno Cáceres",
+        "nota": 3.5,
+        "criterios": [
+          {
+            "criterio": "Comprensión del ciclo urbano del agua",
+            "nivel": "en proceso",
+            "puntos": 1.5,
+            "maximo": 3,
+            "comentario": "Piezas del ciclo sin conexión.",
+            "cita": null
+          },
+          {
+            "criterio": "Uso de evidencia textual de la carpeta",
+            "nivel": "no logrado",
+            "puntos": 0,
+            "maximo": 2,
+            "comentario": "Sin citas.",
+            "cita": null
+          },
+          {
+            "criterio": "Dos medidas concretas y justificadas",
+            "nivel": "no logrado",
+            "puntos": 0.5,
+            "maximo": 2,
+            "comentario": "Ideas vagas.",
+            "cita": {
+              "doc": "31-entrega-cáceres.md",
+              "line": 11,
+              "quote": "usar mejor el recurso, aunque no sé bien cómo implementarlas",
+              "verified": true
+            }
+          },
+          {
+            "criterio": "Claridad, organización y ortografía",
+            "nivel": "en proceso",
+            "puntos": 1,
+            "maximo": 2,
+            "comentario": "Frases sueltas y cierre genérico.",
+            "cita": null
+          },
+          {
+            "criterio": "Cumple formato",
+            "nivel": "en proceso",
+            "puntos": 0.5,
+            "maximo": 1,
+            "comentario": "Muy corto.",
+            "cita": null
+          }
+        ],
+        "feedback": "Tenés etapas del sistema, pero quedan sin hilo. Contá el viaje del agua en orden y proponé una medida que se pueda implementar.",
+        "fortalezas": [
+          "Menciona etapas del sistema"
+        ],
+        "a_mejorar": [
+          "Hilo del texto",
+          "Medidas concretas"
+        ]
+      }
+    ],
+    "diagnostico": {
+      "promedio": 6.6,
+      "criterios_mas_flojos": [
+        "Uso de evidencia textual de la carpeta",
+        "Dos medidas concretas y justificadas",
+        "Cumple formato (largo)"
+      ],
+      "errores_comunes": [
+        "No citan pasajes textuales entre comillas",
+        "Cierres genéricos como 'el agua es importante para la vida'",
+        "Medidas vagas sin justificación ni modo de implementación",
+        "Textos de 150-300 palabras cuando se pedían 500-800",
+        "Frases idénticas copiadas entre compañeros"
+      ],
+      "que_reenzenar": [
+        "Cómo citar textualmente con comillas y ubicar el pasaje",
+        "Diseño de medidas concretas y su justificación",
+        "Estructura del ciclo urbano: río → planta → red → cloacal → río",
+        "Escritura propia y extensión mínima"
+      ],
+      "copias_sospechosas": [
+        {
+          "entrega_a": "09-entrega-ibáñez.md",
+          "entrega_b": "10-entrega-quiroga.md",
+          "motivo": "Párrafos casi idénticos de la línea 5 a la 21, con mínimos cambios de conectores"
+        },
+        {
+          "entrega_a": "04-entrega-ferreyra.md",
+          "entrega_b": "07-entrega-molina.md",
+          "motivo": "Comparten la misma cita y las frases sobre educación y medición"
+        },
+        {
+          "entrega_a": "07-entrega-molina.md",
+          "entrega_b": "24-entrega-vera.md",
+          "motivo": "Repiten el bloque sobre napas y arroyos y el cierre casi igual"
+        },
+        {
+          "entrega_a": "08-entrega-bravo.md",
+          "entrega_b": "07-entrega-molina.md",
+          "motivo": "Frases idénticas sobre medidores y el cuadro de consumos por barrio"
+        },
+        {
+          "entrega_a": "18-entrega-aguirre.md",
+          "entrega_b": "23-entrega-barrios.md",
+          "motivo": "Misma cita doble y estructura de párrafos paralela"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "model": "subq-savant-1.4",
+    "docs": [
+      {
+        "name": "00-consigna.md",
+        "lines": 15,
+        "chars": 641
+      },
+      {
+        "name": "01-rubrica.md",
+        "lines": 10,
+        "chars": 379
+      },
+      {
+        "name": "02-entrega-ruiz.md",
+        "lines": 22,
+        "chars": 2261
+      },
+      {
+        "name": "03-entrega-sosa.md",
+        "lines": 14,
+        "chars": 873
+      },
+      {
+        "name": "04-entrega-ferreyra.md",
+        "lines": 20,
+        "chars": 1532
+      },
+      {
+        "name": "05-entrega-duarte.md",
+        "lines": 18,
+        "chars": 1383
+      },
+      {
+        "name": "06-entrega-acuña.md",
+        "lines": 14,
+        "chars": 918
+      },
+      {
+        "name": "07-entrega-molina.md",
+        "lines": 20,
+        "chars": 1588
+      },
+      {
+        "name": "08-entrega-bravo.md",
+        "lines": 18,
+        "chars": 1450
+      },
+      {
+        "name": "09-entrega-ibáñez.md",
+        "lines": 22,
+        "chars": 2261
+      },
+      {
+        "name": "10-entrega-quiroga.md",
+        "lines": 22,
+        "chars": 2261
+      },
+      {
+        "name": "11-entrega-peralta.md",
+        "lines": 22,
+        "chars": 2231
+      },
+      {
+        "name": "12-entrega-ríos.md",
+        "lines": 20,
+        "chars": 1611
+      },
+      {
+        "name": "13-entrega-vega.md",
+        "lines": 22,
+        "chars": 2200
+      },
+      {
+        "name": "14-entrega-medina.md",
+        "lines": 20,
+        "chars": 1633
+      },
+      {
+        "name": "15-entrega-cabrera.md",
+        "lines": 14,
+        "chars": 852
+      },
+      {
+        "name": "16-entrega-salgado.md",
+        "lines": 14,
+        "chars": 872
+      },
+      {
+        "name": "17-entrega-ledesma.md",
+        "lines": 20,
+        "chars": 1629
+      },
+      {
+        "name": "18-entrega-aguirre.md",
+        "lines": 22,
+        "chars": 2271
+      },
+      {
+        "name": "19-entrega-ojeda.md",
+        "lines": 18,
+        "chars": 1377
+      },
+      {
+        "name": "20-entrega-maldonado.md",
+        "lines": 22,
+        "chars": 2227
+      },
+      {
+        "name": "21-entrega-etcheverry.md",
+        "lines": 20,
+        "chars": 1638
+      },
+      {
+        "name": "22-entrega-giménez.md",
+        "lines": 14,
+        "chars": 824
+      },
+      {
+        "name": "23-entrega-barrios.md",
+        "lines": 22,
+        "chars": 2232
+      },
+      {
+        "name": "24-entrega-vera.md",
+        "lines": 20,
+        "chars": 1589
+      },
+      {
+        "name": "25-entrega-romero.md",
+        "lines": 20,
+        "chars": 1581
+      },
+      {
+        "name": "26-entrega-navarro.md",
+        "lines": 18,
+        "chars": 1477
+      },
+      {
+        "name": "27-entrega-correa.md",
+        "lines": 22,
+        "chars": 2156
+      },
+      {
+        "name": "28-entrega-escobar.md",
+        "lines": 14,
+        "chars": 892
+      },
+      {
+        "name": "29-entrega-paredes.md",
+        "lines": 20,
+        "chars": 1576
+      },
+      {
+        "name": "30-entrega-figueroa.md",
+        "lines": 14,
+        "chars": 831
+      },
+      {
+        "name": "31-entrega-cáceres.md",
+        "lines": 14,
+        "chars": 876
+      }
+    ],
+    "chars": 52121,
+    "approxInputTokens": 13031,
+    "usage": {
+      "promptTokens": 16017,
+      "completionTokens": 15310
+    },
+    "elapsedMs": 146925,
+    "attempts": 1,
+    "citationCheck": {
+      "total": 24,
+      "verified": 24,
+      "unverified": 0
+    },
+    "gradeAdjustments": [],
+    "mode": "single",
+    "reasoningChars": 15550
+  }
+}
