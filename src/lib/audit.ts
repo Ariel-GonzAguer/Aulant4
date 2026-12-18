@@ -27,6 +27,8 @@ export type CorreccionMeta = {
   mode?: 'single' | 'two-phase';
   triageCandidates?: number;
   truncated?: boolean;
+  /** Caracteres de razonamiento interno del intento que produjo la corrección. */
+  reasoningChars?: number;
 };
 
 export type AuditMode = 'auto' | 'single' | 'two-phase';
@@ -115,7 +117,10 @@ export async function runAula(
 ): Promise<CorreccionOutcome> {
   const started = Date.now();
   const mode = options.mode ?? 'auto';
-  const reasoningEffort = process.env.SUBQ_REASONING_EFFORT || undefined;
+  // Esfuerzos más altos queman el presupuesto de salida de 32k en razonamiento
+  // interno y pueden devolver cero contenido (medido 2026-12-16/17). Minimal
+  // es el default en todo el flujo; override con SUBQ_REASONING_EFFORT.
+  const reasoningEffort = process.env.SUBQ_REASONING_EFFORT || 'minimal';
   const deps: Deps = {
     started,
     ...(options.instruction ? { instruction: options.instruction } : {}),
@@ -167,8 +172,8 @@ async function runSinglePass(
 
   for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
     attempts = attempt;
+    // maxTokens is left to chat(): SUBQ_MAX_TOKENS (default 32k).
     const result = await chat(messages, {
-      maxTokens: 32_000,
       ...(reasoningEffort ? { reasoningEffort } : {}),
     });
     model = result.model;
@@ -192,6 +197,7 @@ async function runSinglePass(
           citationCheck: checked.stats,
           gradeAdjustments: normalized.ajustes,
           mode: 'single',
+          reasoningChars: result.reasoningChars,
           ...(parsed.truncated ? { truncated: true } : {}),
         },
       };
@@ -222,8 +228,10 @@ async function runSinglePass(
 
 /**
  * Dos fases: una lista corta de triaje (salida mínima, esfuerzo bajo) y una
- * pasada de detalle que solo verifica esos candidatos. Cada fase manda el
- * paquete completo, así que el mecanismo de contexto largo no cambia.
+ * pasada de detalle que corrige todas las entregas verificando esos
+ * candidatos. Cada fase manda el paquete completo, así que el mecanismo de
+ * contexto largo no cambia, y cada fase tiene un reintento breve si la
+ * respuesta vuelve vacía o no parseable.
  */
 async function runTwoPhase(
   corpus: Corpus,
@@ -231,16 +239,35 @@ async function runTwoPhase(
   deps: Deps,
 ): Promise<CorreccionOutcome> {
   const effort = deps.reasoningEffort ?? 'minimal';
+  let attempts = 0;
 
-  const triage = await chat(
-    [
-      { role: 'system', content: TRIAGE_PROMPT },
-      { role: 'user', content: buildTriageUserPrompt(corpus.text, deps.instruction) },
-    ],
-    { maxTokens: 32_000, reasoningEffort: effort },
-  );
+  /* Fase 1: triaje. Salida mínima; un reintento breve si falla. */
+  const triageMessages: ChatMessage[] = [
+    { role: 'system', content: TRIAGE_PROMPT },
+    { role: 'user', content: buildTriageUserPrompt(corpus.text, deps.instruction) },
+  ];
 
-  const parsedTriage = parseTriage(triage.content);
+  let triage = await chat(triageMessages, { reasoningEffort: effort });
+  attempts += 1;
+  let parsedTriage = parseTriage(triage.content);
+  if ((parsedTriage.candidates ?? []).length === 0) {
+    triage = await chat(
+      [
+        ...triageMessages,
+        { role: 'assistant', content: triage.content || '(vacío)' },
+        {
+          role: 'user',
+          content:
+            'Tu respuesta anterior fue vacía o no era JSON válido. Respondé SOLO con el objeto ' +
+            'JSON: máximo 8 candidatos, una línea corta cada uno, sin razonar en la respuesta.',
+        },
+      ],
+      { reasoningEffort: effort },
+    );
+    attempts += 1;
+    parsedTriage = parseTriage(triage.content);
+  }
+
   const candidates = parsedTriage.candidates ?? [];
   if (candidates.length === 0) {
     return {
@@ -254,22 +281,41 @@ async function runTwoPhase(
         ),
       ),
       raw: triage.content,
-      attempts: 1,
+      attempts,
     };
   }
 
-  const detail = await chat(
-    [
-      { role: 'system', content: SYSTEM_PROMPT },
-      {
-        role: 'user',
-        content: buildDetailUserPrompt(corpus.text, candidates, deps.instruction),
-      },
-    ],
-    { maxTokens: 32_000, reasoningEffort: effort },
-  );
+  /* Fase 2: detalle. Corrige las entregas; un reintento breve si falla. */
+  const detailMessages: ChatMessage[] = [
+    { role: 'system', content: SYSTEM_PROMPT },
+    {
+      role: 'user',
+      content: buildDetailUserPrompt(corpus.text, candidates, deps.instruction),
+    },
+  ];
 
-  const parsed = parseCorreccion(detail.content);
+  let detail = await chat(detailMessages, { reasoningEffort: effort });
+  attempts += 1;
+  let parsed = parseCorreccion(detail.content);
+  if (!parsed.correccion) {
+    detail = await chat(
+      [
+        ...detailMessages,
+        { role: 'assistant', content: detail.content || '(vacío)' },
+        {
+          role: 'user',
+          content:
+            'Tu respuesta anterior fue vacía o no era JSON válido. Corregí solo las entregas ' +
+            'de los candidatos más fuertes (máximo 5) y respondé SOLO con el objeto JSON del ' +
+            'esquema, en textos de una oración.',
+        },
+      ],
+      { reasoningEffort: effort },
+    );
+    attempts += 1;
+    parsed = parseCorreccion(detail.content);
+  }
+
   if (!parsed.correccion) {
     return {
       ok: false,
@@ -282,7 +328,7 @@ async function runTwoPhase(
         ),
       ),
       raw: detail.content,
-      attempts: 2,
+      attempts,
     };
   }
 
@@ -298,11 +344,12 @@ async function runTwoPhase(
       approxInputTokens: corpus.approxTokens,
       usage: detail.usage,
       elapsedMs: Date.now() - deps.started,
-      attempts: 2,
+      attempts,
       citationCheck: checked.stats,
       gradeAdjustments: normalized.ajustes,
       mode: 'two-phase',
       triageCandidates: candidates.length,
+      reasoningChars: detail.reasoningChars,
       ...(parsed.truncated ? { truncated: true } : {}),
     },
   };

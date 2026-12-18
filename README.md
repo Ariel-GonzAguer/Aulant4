@@ -2,6 +2,8 @@
 
 **Corrección con criterio.** Subí la consigna, la rúbrica y todas las entregas de una clase: Aula devuelve, por alumno, nota, desglose por criterio y feedback; y a nivel clase, qué criterio quedó flojo, qué errores se repiten, qué reenseñar y qué entregas se parecen demasiado.
 
+**Demo de 30 segundos:** [español](demo/aula.mp4) · [English](demo/aula-en.mp4)
+
 Entrada para la **Contextmaxxing Competition** (categoría Agent Workflow).
 
 ## Para quién es
@@ -49,11 +51,11 @@ npm run audit -- samples/clase   # o por consola
 
 [`docs/example-correccion.md`](docs/example-correccion.md) es la corrección real de la clase de ejemplo: notas 10 / 4 / 8, promedio 7.3, 9/9 citas verificadas y la copia parcial entre dos entregas detectada al leerlas juntas.
 
-- Variables opcionales para corridas grandes: `SUBQ_MAX_TOKENS` (presupuesto de salida, por defecto 32k) y `SUBQ_REASONING_EFFORT` (`low` recorta el razonamiento interno del modelo).
+- Variables opcionales para corridas grandes: `SUBQ_MAX_TOKENS` (presupuesto de salida, por defecto 32k) y `SUBQ_REASONING_EFFORT` (por defecto `minimal`, el valor más bajo aceptado y el único que deja lugar seguro para la respuesta; `none` está rechazado por la API).
 
 ## Formatos y tests
 
-- Entrada de texto: `.txt`, `.md`, `.csv`, `.json`, `.xml`, `.html`, `.log`, `.yaml` y **`.pdf`** (capa de texto extraída con `unpdf`).
+- Entrada de texto: `.txt`, `.md`, `.csv`, `.json`, `.xml`, `.html`, `.log`, `.yaml`, **`.pdf`** (capa de texto extraída con `unpdf`) y **`.docx`** (texto extraído con `mammoth`; el `.doc` viejo, Word 97-2003, no está soportado).
 - `npm test` corre los tests del núcleo: recálculo determinístico de notas, parseo, recorte de JSON y verificación de citas.
 - El botón **Ver ejemplo** (o `/?example=1`) muestra la corrección real guardada en `docs/example-correccion.json` sin gastar una llamada.
 
@@ -61,7 +63,7 @@ npm run audit -- samples/clase   # o por consola
 
 Savant razona internamente antes de responder y ese razonamiento se cobra contra el presupuesto de salida (tope real: 32k tokens). En corpus largos puede agotarlo y devolver una respuesta vacía. No es un problema de longitud de contexto: importa la dificultad de la tarea, no cuántos tokens entran.
 
-Aula lo maneja en capas: salida acotada, reintento que baja el esfuerzo de razonamiento, y en el modo `auto` (default) una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que corrige todas las entregas verificando esos candidatos. Cada fase manda el paquete completo. Se fuerza con `--two-phase` en el CLI. El triaje y los reintentos usan `reasoning_effort: minimal` (el valor más bajo aceptado) porque es lo que efectivamente deja lugar para la respuesta.
+Aula lo maneja en capas: el `reasoning_effort` por defecto es `minimal` en todos los pedidos (override con `SUBQ_REASONING_EFFORT`), la salida está acotada, y en el modo `auto` (default) hay una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que corrige todas las entregas verificando esos candidatos. Cada fase manda el paquete completo y tiene un reintento breve ("respondé solo con el JSON, máximo N ítems") si la respuesta vuelve vacía o no parseable. Se fuerza con `--two-phase` en el CLI.
 
 ## Estructura
 
@@ -89,7 +91,7 @@ Hecho con [Waku](https://waku.gg), React 19 y Tailwind CSS.
 
 ## Límites
 
-- PDF sí (capa de texto); DOCX todavía no.
+- PDF (capa de texto) y `.docx` (`mammoth`) sí; el `.doc` viejo (Word 97-2003) no.
 - Propone una nota; la decisión final es de la docente.
 - Puede equivocarse al interpretar; las citas se verifican, las conclusiones no.
 - No detecta plagio contra internet: solo parecidos dentro del paquete entregado.
