@@ -9,6 +9,7 @@
     "start": "waku start",
     "typegen": "waku router typegen",
     "audit": "node scripts/audit.ts",
+    "generar": "node scripts/generar-clase.ts",
     "test": "node --test src/lib/*.test.ts"
   },
   "dependencies": {
