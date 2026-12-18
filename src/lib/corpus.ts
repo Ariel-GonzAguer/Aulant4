@@ -3,6 +3,7 @@
  * per-document line numbers, so the model can cite exactly (doc, line).
  * No chunking, no retrieval: the whole corpus goes in a single request.
  */
+import mammoth from 'mammoth';
 import { extractText, getDocumentProxy } from 'unpdf';
 
 export type CorpusDoc = {
@@ -36,8 +37,17 @@ export function isPdf(name: string, mime = ''): boolean {
   return name.toLowerCase().endsWith('.pdf') || mime === 'application/pdf';
 }
 
+/** Modern Word documents only; the legacy binary .doc format is not supported. */
+export function isDocx(name: string, mime = ''): boolean {
+  return (
+    name.toLowerCase().endsWith('.docx') ||
+    mime ===
+      'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+  );
+}
+
 export function isSupportedText(name: string, mime = ''): boolean {
-  if (isPdf(name, mime)) return true;
+  if (isPdf(name, mime) || isDocx(name, mime)) return true;
   const lower = name.toLowerCase();
   if (TEXT_EXTENSIONS.some((ext) => lower.endsWith(ext))) return true;
   return (
@@ -79,6 +89,19 @@ export async function readUploads(files: File[]): Promise<CorpusDoc[]> {
       const pdf = await getDocumentProxy(new Uint8Array(await file.arrayBuffer()));
       const extracted = await extractText(pdf, { mergePages: true });
       text = extracted.text;
+    } else if (isDocx(file.name, file.type)) {
+      try {
+        const { value } = await mammoth.extractRawText({
+          buffer: Buffer.from(await file.arrayBuffer()),
+        });
+        text = value;
+      } catch (error) {
+        throw new Error(
+          `Could not extract text from ${file.name}. Is it a valid .docx? ` +
+            `Legacy binary .doc is not supported: re-save as .docx or PDF. ` +
+            `(${error instanceof Error ? error.message : String(error)})`,
+        );
+      }
     } else {
       text = await file.text();
     }
