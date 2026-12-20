@@ -71,6 +71,8 @@ Savant razona internamente antes de responder y ese razonamiento se cobra contra
 
 Aula lo maneja en capas: el `reasoning_effort` por defecto es `minimal` en todos los pedidos (override con `SUBQ_REASONING_EFFORT`), la salida está acotada, y en el modo `auto` (default) hay una **corrección en dos fases**: un triaje corto de candidatos y una pasada de detalle que corrige todas las entregas verificando esos candidatos. Cada fase manda el paquete completo y tiene un reintento breve ("respondé solo con el JSON, máximo N ítems") si la respuesta vuelve vacía o no parseable. Se fuerza con `--two-phase` en el CLI.
 
+Y también pasa lo inverso: una respuesta que crece demasiado. En la primera corrida real de la clase de 30, el feedback verboso por alumno cortó la respuesta a mitad del JSON (15 de 30 alumnos) y el informe salió con el aviso "parcial" en el encabezado. La corrección fue de producto, no de infraestructura: el prompt pide JSON compacto (comentarios en una frase, citas de hasta 12 palabras) y la misma clase entra completa, con margen.
+
 ## Estructura
 
 ```
